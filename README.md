@@ -28,7 +28,6 @@
 - **Focus:** applied ML that can be checked: leak-free evaluation, held-out splits, confidence intervals, and results that admit when there's no effect
 - **Domains:** financial data (filings, market news, transactions), computer vision, LLM fine-tuning
 - **Recent:** 🥇 1st place, Synapse ML track, Ascent Builders TechFest, May 2026
-- **How I work:** I build with AI coding agents (Claude Code) and say so
 
 ---
 
